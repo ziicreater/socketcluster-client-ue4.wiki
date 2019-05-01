@@ -13,4 +13,6 @@ _*Note : If you are using the next generation aSyngular change the protocol vers
 ## Reference to SocketCluster Client instance
 make sure that after creating the SocketCluster Client instance you save the instance to a variable in Blueprint other wise it will be garbage collected after a couple minutes since the engine does not know if this instance is still being used or not.
 
+_*Note : The variable type is SCClientSocket,_
+
 ![Screenshot](https://i.ibb.co/ZKWNgDG/socketcluster-create-reference.png)
