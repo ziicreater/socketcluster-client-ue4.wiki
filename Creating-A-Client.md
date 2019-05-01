@@ -9,3 +9,8 @@ _*Note : Keep in mind that the create function as to be able to access the game 
 ![Screenshot](https://i.ibb.co/mtzDVLR/socketcluster-create-advanced.png)
 
 _*Note : If you are using the next generation aSyngular change the protocol version to ASyngular and the path to /asyngular/,_
+
+## Reference to SocketCluster Client instance
+make sure that after creating the SocketCluster Client instance you save the instance to a variable in Blueprint other wise it will be garbage collected after a couple minutes since the engine does not know if this instance is still being used or not.
+
+![Screenshot](https://i.ibb.co/ZKWNgDG/socketcluster-create-reference.png)
