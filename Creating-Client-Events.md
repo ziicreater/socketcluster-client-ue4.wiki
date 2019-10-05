@@ -1,5 +1,3 @@
-## Creating SocketCluster Client Events
-
 SCClientSocket events can be created with the On function and the event you want to listen for.
 
 ![Screenshot](https://i.ibb.co/MBXqP0L/socketcluster-client-event-self.png)
