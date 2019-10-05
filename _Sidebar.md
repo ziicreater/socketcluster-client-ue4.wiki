@@ -5,7 +5,7 @@
 
 **Getting Started With Blueprints**
 * [Creating A Client](https://github.com/ziicreater/socketcluster-client-ue4/wiki/Creating-A-Client)
-* [Creating Client Events](https://github.com/ziicreater/socketcluster-client-ue4/wiki/Creating-Client-Events)
+* [Client Events](https://github.com/ziicreater/socketcluster-client-ue4/wiki/Client-Events)
 
 
 
