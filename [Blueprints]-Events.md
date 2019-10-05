@@ -58,9 +58,9 @@ _The event you want to listen for, all events are listed below but you can also 
 >All data that arrives on this socket is emitted through this event as a string.
 
 ## Handler
-_The name of the function that gets called when the event is fired._
+_The name of the function that gets called when the event is triggerd._
 
-The function needs to have a single parameter of the type SCJsonValue, there you can receive any data that has been send or triggered by the event.
+The function needs to have a single parameter of the type SCJsonValue, there you can receive any data that has been sent by the event.
 
 ![Screenshot](https://i.ibb.co/CBPwFyg/socketcluster-client-event-function.png)
 
