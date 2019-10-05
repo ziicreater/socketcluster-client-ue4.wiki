@@ -25,6 +25,8 @@ All events are listed below. You can also find the list in the [official documen
 **'connecting'**
 >Triggers whenever the socket initiates a connection to the server - This includes reconnects. In order capture the very first 'connecting' event, you will need to set the initial autoConnect option to false when you create the socket with create() function - You will need to register the handler before you call connect() function.
 
+![Screenshot](https://i.ibb.co/FgdLhdm/socketcluster-client-event-connecting.png)
+
 **'raw'**
 >This gets triggered whenever the server socket on the other side calls socket.send(...).
 
