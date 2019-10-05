@@ -3,9 +3,12 @@
 * [Home](https://github.com/ziicreater/socketcluster-client-ue4/wiki)
 * [FAQ](https://github.com/ziicreater/socketcluster-client-ue4/wiki/FAQ)
 
-**Getting Started With Blueprints**  
+**API**
+* [SCClient](https://github.com/ziicreater/socketcluster-client-ue4/wiki/)
+* [SCClientSocket](https://github.com/ziicreater/socketcluster-client-ue4/wiki/)
+* [SCChannel](https://github.com/ziicreater/socketcluster-client-ue4/wiki/)
 
-*SCClientSocket*
+**Getting Started With Blueprints**  
 * [Creating a instance](https://github.com/ziicreater/socketcluster-client-ue4/wiki/%5BBlueprints%5D-Creating-A-Instance)
 * [Events](https://github.com/ziicreater/socketcluster-client-ue4/wiki/%5BBlueprints%5D-Events)
 
