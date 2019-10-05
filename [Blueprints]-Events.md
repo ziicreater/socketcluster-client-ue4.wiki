@@ -3,7 +3,9 @@ Client events can be created with the On function, and the name of the event.
 ![Screenshot](https://i.ibb.co/MBXqP0L/socketcluster-client-event-self.png)
 
 ## Event
-_The name of the event.  All events are listed below. You can also find the list in the [official documentation](https://socketcluster.io/#!/docs/api-scsocket-client)._
+_The name of the event.  
+All events are listed below.  
+You can also find the list in the [official documentation](https://socketcluster.io/#!/docs/api-scsocket-client)._
 
 
 **'error'**  
