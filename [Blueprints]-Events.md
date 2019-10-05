@@ -59,7 +59,7 @@ All events are listed below. You can also find the list in the [official documen
 >All data that arrives on this socket is emitted through this event as a string.
 
 ## Handler
-_The name of the function that gets called when the event is triggerd._
+_The name of the function that gets called when the event is triggered._
 
 The function needs to have a single parameter of the type SCJsonValue, there you can receive any data that has been sent by the event.
 
