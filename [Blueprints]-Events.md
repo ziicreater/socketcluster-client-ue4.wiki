@@ -70,7 +70,7 @@ The function needs to have a single parameter of the type SCJsonValue, there you
 
 ## Handler Target
 _The location of the function.  
-If the function is in the same blueprint where you call the On function, Then you don't have to specify a location because the handler target defaults to self.._
+If the function is in the same blueprint where you call the On function, then you don't have to specify a location, because the handler target defaults to self._
 
 ## Removing
 
