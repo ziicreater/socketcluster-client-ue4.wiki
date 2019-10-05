@@ -69,7 +69,8 @@ The function needs to have a single parameter of the type SCJsonValue, there you
 ![Screenshot](https://i.ibb.co/Nnk6DJY/socketcluster-client-event-onconnect.png)
 
 ## Handler Target
-_The location where the function is located, if the function is in the same blueprint where you call the On function you don't have to do anything since the function defaults to self.._
+_The location of the function.  
+If the function is in the same blueprint where you call the On function, Then you don't have to specify a location because the handler target defaults to self.._
 
 ## Removing
 
