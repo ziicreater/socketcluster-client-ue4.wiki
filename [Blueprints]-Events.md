@@ -1,9 +1,9 @@
-SCClientSocket events can be created with the On function and the event you want to listen for.
+Client events can be created with the On function, and the name of the event.
 
 ![Screenshot](https://i.ibb.co/MBXqP0L/socketcluster-client-event-self.png)
 
 ## Event
-_The event you want to listen for, all events are listed below but you can also find the list at the official documentation._
+_The name of the event, all events are listed below but you can also find the list at the official documentation._
 
 
 **'error'**  
@@ -74,6 +74,6 @@ If the function is in the same blueprint where you call the On function, then yo
 
 ## Removing
 
-SCClientSocket events can be removed with the Off function and the event you want to remove.
+Client events can be removed with the Off function, and the name of the event.
 
 ![Screenshot](https://i.ibb.co/R2K0T9n/socketcluster-client-event-off.png)
