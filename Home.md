@@ -14,7 +14,10 @@ There are two ways to download and install this plugin.
 
 ### 1 - Using The Marketplace
 
-Coming Soon...
+1. Search for SocketCluster client or look under code plugins
+
+2. Press **Install To Engine** wait for it to download and install and you are ready to use SocketCluster in UE4
+![screenshot](https://i.ibb.co/1Twb7pt/socketcluster-marketplace-install.png)
 
 ### 2 - Manual Download & Install
 
