@@ -61,7 +61,7 @@ All events are listed below. You can also find the list in the [official documen
 ## Handler
 _The name of the function that gets called when the event is triggered._
 
-The function needs to have a single parameter of the type SCJsonValue, there you can receive any data that has been sent by the event.
+The function needs to have a single parameter of the type SCJsonValue. There you can receive any data that has been sent by the event.
 
 ![Screenshot](https://i.ibb.co/CBPwFyg/socketcluster-client-event-function.png)
 
