@@ -66,3 +66,9 @@ The function needs to have a single parameter of the type SCJsonValue, there you
 
 ## Handler Target
 _The location where the function is located, if the function is in the same blueprint where you call the On function you don't have to do anything since the function defaults to self.._
+
+## Removing
+
+SCClientSocket events can be removed with the Off function and the event you want to remove.
+
+![Screenshot](https://i.ibb.co/R2K0T9n/socketcluster-client-event-off.png)
