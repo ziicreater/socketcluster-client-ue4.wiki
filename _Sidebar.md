@@ -8,10 +8,11 @@
 * [SCClientSocket](https://github.com/ziicreater/socketcluster-client-ue4/wiki/)
 * [SCChannel](https://github.com/ziicreater/socketcluster-client-ue4/wiki/)
 
-**Getting Started With Blueprints**  
+**Guides**
+
+*Getting Started With Blueprints*
+
 * [Creating a instance](https://github.com/ziicreater/socketcluster-client-ue4/wiki/%5BBlueprints%5D-Creating-A-Instance)
 * [Events](https://github.com/ziicreater/socketcluster-client-ue4/wiki/%5BBlueprints%5D-Events)
 
-
-
-**Getting Started With C++**
+*Getting Started With C++*
