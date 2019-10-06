@@ -8,7 +8,10 @@ This is the root standalone object for the SocketCluster client plugin - You can
   
 _The SC client version number._  
 
+Blueprints :  
 ![screenshot](https://i.ibb.co/yqqhY0M/socketcluster-version.png)
+
+C++ :   
 
 * clients 
    
