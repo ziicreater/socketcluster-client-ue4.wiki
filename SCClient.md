@@ -7,8 +7,12 @@ This is the root standalone object for the SocketCluster client plugin - You can
 * version  
 _The SC client version number._  
 
+![screenshot](https://i.ibb.co/yqqhY0M/socketcluster-version.png)
+
 * clients  
 _An TMap which holds all current SC clients/sockets.  _
+
+![screenshot](https://i.ibb.co/92n41ZJ/socketcluster-clients.png)
 
 ## Methods:
 
