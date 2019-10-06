@@ -15,5 +15,4 @@
 * [Creating a instance](https://github.com/ziicreater/socketcluster-client-ue4/wiki/%5BBlueprints%5D-Creating-A-Instance)
 * [Events](https://github.com/ziicreater/socketcluster-client-ue4/wiki/%5BBlueprints%5D-Events)
 
-*Getting Started With C++*
-_Coming Soon_
+*Getting Started With C++*  
