@@ -52,7 +52,7 @@ Here are some properties that you set on the create function :
 | RejectUnauthorized | Boolean | Set this to false during debugging - Otherwise client connection will fail when using self-signed certificates. |
 | AutoSubscribeOnConnect| Boolean | This is true by default. If you set this to false, then the socket will not automatically try to subscribe to pending subscriptions on connect - Instead, you will have to manually invoke the ProcessPendingSubscriptions function from inside the 'connect' event handler on the client side. |
 | CodecEngine | USCCodecEngine | Lets you set a custom codec engine. This allows you to specify how data gets encoded before being sent over the wire and how it gets decoded once it reaches the other side. |
-
+| ChannelPrefix | FString | Global default channel prefix. |
 * destroy 
    
 _Completely destroys a socket. You just need to pass the SCClientSocket object which you want to destroy. This is the same as calling SCClientSocket->Destroy()._  
