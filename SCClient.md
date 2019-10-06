@@ -5,18 +5,22 @@ This is the root standalone object for the SocketCluster client plugin - You can
 ## Properties :
 
 * version  
+  
 _The SC client version number._  
 
 ![screenshot](https://i.ibb.co/yqqhY0M/socketcluster-version.png)
 
-* clients  
+* clients 
+   
 _An TMap which holds all current SC clients/sockets.  _
 
 ![screenshot](https://i.ibb.co/92n41ZJ/socketcluster-clients.png)
 
 ## Methods:
 
-* create
+* create  
+  
+Creates and returns a new socket connection to the specified host.
 
 ![screenshot](https://i.ibb.co/dWH8Y5Q/socketcluster-ue4.gif)
 
@@ -49,6 +53,8 @@ Here are some properties that you set on the create function :
 | AutoSubscribeOnConnect| Boolean | This is true by default. If you set this to false, then the socket will not automatically try to subscribe to pending subscriptions on connect - Instead, you will have to manually invoke the ProcessPendingSubscriptions function from inside the 'connect' event handler on the client side. |
 | CodecEngine | USCCodecEngine | Lets you set a custom codec engine. This allows you to specify how data gets encoded before being sent over the wire and how it gets decoded once it reaches the other side. |
 
-* destroy  
-_Completely destroys a socket. You just need to pass the SCClientSocket object which you want to destroy. This is the same as calling SCClientSocket->Destroy()._
+* destroy 
+   
+_Completely destroys a socket. You just need to pass the SCClientSocket object which you want to destroy. This is the same as calling SCClientSocket->Destroy()._  
+
 ![screenshot](https://i.ibb.co/25rcw7L/socketcluster-destroy.png)
