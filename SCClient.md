@@ -51,3 +51,4 @@ Here are some properties that you set on the create function :
 
 * destroy  
 _Completely destroys a socket. You just need to pass the SCClientSocket object which you want to destroy. This is the same as calling SCClientSocket->Destroy()._
+![screenshot](https://i.ibb.co/25rcw7L/socketcluster-destroy.png)
