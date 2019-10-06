@@ -27,6 +27,8 @@ Here are some properties that you set on the create function :
 | ProtocolVersion | Enum | Protocol version for compatibility with ASyngular, Defaults to SocketCluster |
 | Query         | SCJson Object | A map of key-value pairs which will be used as query parameters for the initial HTTP handshake which will initiate the WebSocket connection.|
 | AckTimeout    | Float (milliseconds) | This is the timeout for getting a response to a SCSocket emit event (when a callback is provided).|
+| ConnectTimeout | Float | The time it takes before the connect time out event gets called.  |
+| PingTimeoutDisabled | Boolean | Disables the ping time out timer. |
 | AutoConnect | Boolean | Whether or not to automatically connect the socket as soon as it is created. Default is true.|
 | AutoReconnect | Boolean | Whether or not to automatically reconnect the socket when it loses the connection.|
 | ReconnectInitialDelay | Float (milliseconds) | Defaults to 10.0f |
