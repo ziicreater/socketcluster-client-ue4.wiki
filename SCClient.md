@@ -12,7 +12,7 @@ _The SC client version number._
 
 * clients 
    
-_An TMap which holds all current SC clients/sockets.  _
+_An TMap which holds all current SC clients/sockets._
 
 ![screenshot](https://i.ibb.co/92n41ZJ/socketcluster-clients.png)
 
