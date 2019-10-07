@@ -1,1 +1,1 @@
-## SCChannel
+## API - SCChannel (Client)
