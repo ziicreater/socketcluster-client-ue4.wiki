@@ -4,7 +4,7 @@
 * [FAQ](https://github.com/ziicreater/socketcluster-client-ue4/wiki/FAQ)
 
 **API**
-* [SCClient](https://github.com/ziicreater/socketcluster-client-ue4/wiki/SCClient)
+* [SCClient](https://github.com/ziicreater/socketcluster-client-ue4/wiki/%5BBlueprints%5D-SCClient)
 * [SCClientSocket](https://github.com/ziicreater/socketcluster-client-ue4/wiki/)
 * [SCChannel](https://github.com/ziicreater/socketcluster-client-ue4/wiki/)
 
