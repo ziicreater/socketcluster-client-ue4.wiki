@@ -3,16 +3,19 @@
 * [Home](https://github.com/ziicreater/socketcluster-client-ue4/wiki)
 * [FAQ](https://github.com/ziicreater/socketcluster-client-ue4/wiki/FAQ)
 
-** [Blueprints] API**
+**[Blueprints] API**
 * [SCClient](https://github.com/ziicreater/socketcluster-client-ue4/wiki/%5BBlueprints%5D-SCClient)
 * [SCClientSocket](https://github.com/ziicreater/socketcluster-client-ue4/wiki/)
 * [SCChannel](https://github.com/ziicreater/socketcluster-client-ue4/wiki/)
 
-** [Blueprints] Guides**
+**[Blueprints] Guides**
 
 *Getting Started With Blueprints*
 
 * [Creating a instance](https://github.com/ziicreater/socketcluster-client-ue4/wiki/%5BBlueprints%5D-Creating-A-Instance)
 * [Events](https://github.com/ziicreater/socketcluster-client-ue4/wiki/%5BBlueprints%5D-Events)
 
+**[C++] API**
+
+**[C++] Guides**
 *Getting Started With C++*  
