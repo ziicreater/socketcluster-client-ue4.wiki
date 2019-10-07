@@ -1,5 +1,3 @@
-# Getting Started
-
 <h1 align="center">
   <a href="http://socketcluster.io/"><img src="https://raw.github.com/SocketCluster/socketcluster/master/assets/logo.png" alt="SocketCluster" width="200"></a>
 </h1>
