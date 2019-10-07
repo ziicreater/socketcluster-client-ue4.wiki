@@ -16,6 +16,7 @@
 * [Events](https://github.com/ziicreater/socketcluster-client-ue4/wiki/%5BBlueprints%5D-Events)
 
 **[C++] API**
+* [SCClient](https://github.com/ziicreater/socketcluster-client-ue4/wiki/SCClient)
 
 **[C++] Guides**  
 *Getting Started With C++*  
