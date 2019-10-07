@@ -1,4 +1,4 @@
-## [Blueprints] API - SocketCluster (Client)
+## API - SocketCluster (Client)
 
 This is the root standalone object for the SocketCluster client plugin - You can use it to create socket connections which you can use to interact with the server in real-time.
 
