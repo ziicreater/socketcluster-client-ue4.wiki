@@ -1,1 +1,3 @@
-## API - SCChannel (Client)
+## API - SCChannel (Client)  
+  
+Coming Soon.
