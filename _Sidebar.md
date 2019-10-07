@@ -10,8 +10,7 @@
 
 **[Blueprints] Guides**
 
-*Getting Started With Blueprints*
-
+* [Getting Started](https://github.com/ziicreater/socketcluster-client-ue4/wiki/%5BBlueprints%5D-Getting-Started)
 * [Creating a instance](https://github.com/ziicreater/socketcluster-client-ue4/wiki/%5BBlueprints%5D-Creating-A-Instance)
 * [Events](https://github.com/ziicreater/socketcluster-client-ue4/wiki/%5BBlueprints%5D-Events)
 
