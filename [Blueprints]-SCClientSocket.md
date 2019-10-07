@@ -1,1 +1,1 @@
-## SCClientSocket
+## API - SCClientSocket (Client)
