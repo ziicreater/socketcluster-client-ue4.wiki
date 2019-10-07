@@ -20,4 +20,4 @@
 * [SCChannel](https://github.com/ziicreater/socketcluster-client-ue4/wiki/SCChannel)
 
 **[C++] Guides**  
-*Getting Started With C++*  
+* [Getting Started](https://github.com/ziicreater/socketcluster-client-ue4/wiki/)
