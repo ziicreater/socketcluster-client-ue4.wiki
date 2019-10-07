@@ -1,3 +1,3 @@
-## ## API - SCClientSocket (Client)  
+##API - SCClientSocket (Client)  
   
 Coming Soon.
