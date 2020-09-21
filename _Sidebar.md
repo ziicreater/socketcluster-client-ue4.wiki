@@ -18,6 +18,7 @@
 * [SCClient](https://github.com/ziicreater/socketcluster-client-ue4/wiki/SCClient)
 * [SCClientSocket](https://github.com/ziicreater/socketcluster-client-ue4/wiki/SCClientSocket)
 * [SCChannel](https://github.com/ziicreater/socketcluster-client-ue4/wiki/SCChannel)
+* [SCAuthEngine](https://github.com/ziicreater/socketcluster-client-ue4/wiki/SCChannel)
 
 **[C++] Guides**  
 * [Getting Started](https://github.com/ziicreater/socketcluster-client-ue4/wiki/)
