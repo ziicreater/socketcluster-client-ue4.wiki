@@ -1,5 +1,5 @@
 <h1 align="center">
-  <a href="http://socketcluster.io/"><img src="https://raw.github.com/SocketCluster/socketcluster/master/assets/logo.png" alt="SocketCluster" width="200"></a>
+  <a href="http://socketcluster.io/"><img src="https://socketcluster.io/img/socketcluster-logo-blue.png" alt="SocketCluster" width="100"></a>
 </h1>
 
 SocketCluster is an open source real-time framework for Node.js. It supports both direct client-server communication and group communication via pub/sub channels. It is designed to easily scale to any number of processes/hosts and is ideal for building chat systems.
