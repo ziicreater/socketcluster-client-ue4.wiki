@@ -2,7 +2,7 @@
 
 The default authentication mechanism in SocketCluster is JWT.
 
-Using the SCAuthEngine you can decide what SocketCluster should do with the AuthToken.
+Using the SCAuthEngine you can decide how SocketCluster should do with the AuthToken.
 
 The default AuthEngine ([SCDefaultAuthEngine](https://github.com/ziicreater/socketcluster-client-ue4/blob/master/SocketCluster/Source/SCAuthEngine/Private/SCDefaultAuthEngine.cpp)) loads the AuthToken in memory and will be destroyed when you close the game.
 
