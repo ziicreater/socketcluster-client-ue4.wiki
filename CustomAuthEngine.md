@@ -51,7 +51,7 @@ FString UYOURCLASSNAME::SaveToken(FString Name, FString Token)
 
 FString UYOURCLASSNAME::RemoveToken(FString Name)
 {
-        // Write your Removing code.
+        // Write your removing code.
 }
 
 FString UYOURCLASSNAME::LoadToken(FString Name)
