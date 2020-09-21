@@ -22,5 +22,5 @@
 
 **[C++] Guides**  
 * [Getting Started](https://github.com/ziicreater/socketcluster-client-ue4/wiki/)
-* [AuthEngine](https://github.com/ziicreater/socketcluster-client-ue4/wiki/)
-* [CodecEngine](https://github.com/ziicreater/socketcluster-client-ue4/wiki/)
+* [Custom AuthEngine](https://github.com/ziicreater/socketcluster-client-ue4/wiki/CustomAuthEngine)
+* [Custom CodecEngine](https://github.com/ziicreater/socketcluster-client-ue4/wiki/CustomCodeEngine)
