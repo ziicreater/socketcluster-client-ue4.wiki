@@ -22,20 +22,40 @@ Change the derived class to USCAuthEngine.
 
 Before:
 ``` cpp
-class YOURPROJECTNAME_API YOURCLASSNAME : public UObject
+class YOURPROJECTNAME_API UYOURCLASSNAME : public UObject
 ```
 
 After:
 ``` cpp
-class YOURPROJECTNAME_API YOURCLASSNAME : public USCAuthEngine
+class YOURPROJECTNAME_API UYOURCLASSNAME : public USCAuthEngine
 ```
 ### Step 4:
 Implement the following virtual functions:
 
+_**YOURCLASSNAME.h**_
 ``` cpp
 virtual FString SaveToken(FString Name, FString Token) override;
 
 virtual FString RemoveToken(FString Name) override;
 
 virtual FString LoadToken(FString Name) override;
+```
+
+_**YOURCLASSNAME.cpp**_
+``` cpp
+FString UYOURCLASSNAME::SaveToken(FString Name, FString Token)
+{
+        // Write your saving code.
+}
+
+
+FString UYOURCLASSNAME::RemoveToken(FString Name)
+{
+        // Write your Removing code.
+}
+
+FString UYOURCLASSNAME::LoadToken(FString Name)
+{
+        // Write your loading/retrieving code.
+}
 ```
