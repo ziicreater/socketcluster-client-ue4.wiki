@@ -23,7 +23,7 @@ virtual FString Encode(TSharedPtr<FJsonValue> Data);
 *
 * @param Data		Data to Decode
 *
-* @return		Returns Decoded data in JsonValue.
+* @return		Returns Decoded data in JsonValue format.
 */
 virtual TSharedPtr<FJsonValue> Decode(FString Data);
 ```
