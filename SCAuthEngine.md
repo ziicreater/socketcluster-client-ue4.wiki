@@ -17,7 +17,7 @@ The default AuthEngine ([SCAuthEngine](https://github.com/ziicreater/socketclust
 * @return		Returns Token that has been saved.
 */
 
-virtual FString SaveToken(FString Name, FString Token) override;
+virtual FString SaveToken(FString Name, FString Token);
 ```
 
 ## Removing The AuthToken.
@@ -30,7 +30,7 @@ virtual FString SaveToken(FString Name, FString Token) override;
 * @return		Returns Token that has been removed.
 */
 
-virtual FString RemoveToken(FString Name) override;
+virtual FString RemoveToken(FString Name);
 ```
 
 ## Loading The AuthToken.
@@ -43,5 +43,5 @@ virtual FString RemoveToken(FString Name) override;
 * @return		Returns Token.
 */
 
-virtual FString LoadToken(FString Name) override;
+virtual FString LoadToken(FString Name);
 ```
