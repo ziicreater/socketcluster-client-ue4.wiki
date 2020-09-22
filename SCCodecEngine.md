@@ -1,4 +1,4 @@
-## API - SCCodecEngine
+## API - SCCodecEngine (Client)
 
 The SCCodecEngine Encodes/Decodes Data.
 
