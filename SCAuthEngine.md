@@ -1,4 +1,4 @@
-## API - SCAuthEngine
+## API - SCAuthEngine (Client)
 
 The default authentication mechanism in SocketCluster is JWT.
 
