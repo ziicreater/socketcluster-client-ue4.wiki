@@ -1,3 +1,3 @@
-## API - SocketCluster (Client)  
+## API - SCClient (Client)  
   
 Coming Soon.
