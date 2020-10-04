@@ -9,12 +9,12 @@
 | Port | int32 | Defaults to 80 if !secure otherwise defaults to 443 |
 | Path | FString | The URL which SocketCluster uses to make the initial handshake for the WebSocket. Defaults to '/socketcluster/'. |
 | ProtocolVersion | int32 | Protocol for backwards compatibility. **1 = v14, 2 = v15+** defaults to 2 |
-| AckTimeout | int32 | This is the timeout for getting a response to a SCClientSocket invoke action in milliseconds |
+| AckTimeout | double | This is the timeout for getting a response to a SCClientSocket invoke action in milliseconds |
 | AutoConnect | bool | Whether or not to automatically connect the socket as soon as it is created. Default is true. |
 | AutoReconnect | bool | Whether or not to automatically reconnect the socket when it loses the connection. |
 | AutoReconnectOptions | FJsonObject | Valid FJsonNumber properties are: InitialDelay (milliseconds), Randomness (milliseconds), Multiplier (decimal; default is 1.5) and MaxDelay (milliseconds). |
-| PubSubBatchDuration | int32 | --- |
-| ConnectTimeout | int32 | --- |
+| PubSubBatchDuration | double | --- |
+| ConnectTimeout | double | --- |
 | PingTimeoutDisabled | bool | --- |
 | TimestampRequests | bool | Whether or not to add a timestamp to the WebSocket handshake request. |
 | TimestampParam | FString | The query parameter name to use to hold the timestamp. |
